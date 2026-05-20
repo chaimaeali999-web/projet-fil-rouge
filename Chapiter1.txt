@@ -1,0 +1,104 @@
+Cahier des charges – Projet de vente de fleurs
+1. Présentation générale du projet
+Nom du projet
+
+Flower Shop – Boutique de fleurs en ligne
+
+Problématique
+
+Beaucoup de personnes souhaitent acheter des fleurs pour différentes occasions (mariage, anniversaire, fête, demande en mariage…), mais trouvent difficile de voir rapidement les modèles disponibles ou de contacter facilement le vendeur.
+
+Description de la solution proposée
+
+Le projet consiste à créer une application web de présentation et vente de fleurs.
+Les utilisateurs pourront :
+
+Voir les bouquets disponibles
+Découvrir plusieurs catégories de fleurs
+Choisir un bouquet selon l’occasion
+Voir les prix et descriptions
+Contacter directement le vendeur via WhatsApp pour commander
+Objectifs du projet
+Créer une boutique moderne de fleurs
+Faciliter la présentation des bouquets
+Permettre la commande rapide via WhatsApp
+Développer un site responsive et simple à utiliser
+Utiliser PHP et MySQL dans un projet réel
+2. Spécifications fonctionnelles
+Profils utilisateurs
+Profil	Description
+Visiteur	Consulte les fleurs et contacte le vendeur
+Administrateur	Gère les fleurs et les catégories
+Fonctionnalités du visiteur
+Fonctionnalité	Disponible
+Voir les bouquets	✅
+Rechercher des fleurs	✅
+Voir les détails d’un bouquet	✅
+Voir les prix	✅
+Contacter via WhatsApp	✅
+Voir les fleurs par occasion	✅
+Fonctionnalités administrateur
+Fonctionnalité	Disponible
+Ajouter une fleur	✅
+Modifier une fleur	✅
+Supprimer une fleur	✅
+Ajouter une image	✅
+Gérer les catégories	✅
+3. Spécifications techniques
+Technologies utilisées
+Technologie	Utilisation
+PHP	Backend
+HTML/CSS	Structure
+MySQL	Base de données
+PDO	Connexion sécurisée
+XAMPP	Serveur local
+Architecture du projet
+Fichier	Rôle
+index.php	Accueil
+flowers.php	Liste des fleurs
+details.php	Détails d’une fleur
+add.php	Ajouter une fleur
+edit.php	Modifier
+delete.php	Supprimer
+db.php	Connexion DB
+functions.php	Fonctions CRUD
+4. Spécifications de sécurité
+Requêtes préparées PDO
+Protection contre SQL Injection
+Validation des formulaires
+Protection XSS avec htmlspecialchars()
+Vérification des images uploadées
+5. Base de données
+MCD
+Table flowers
+Champ	Type
+id	INT
+name	VARCHAR
+description	TEXT
+price	DECIMAL
+image	VARCHAR
+category	VARCHAR
+MLD
+6. Gestion de projet
+Outils utilisés
+Outil	Utilisation
+GitHub	Sauvegarde du code
+Git	Versionnage
+Trello	Organisation des tâches
+Figma	Maquettes
+7. Planning prévisionnel
+Phase	Tâches	Durée
+Analyse	Étude du projet	1 jour
+Base de données	Création tables	1 jour
+Développement CRUD	Gestion fleurs	3 jours
+Frontend	Design Bootstrap	2 jours
+WhatsApp API	Bouton commande	1 jour
+Tests	Correction bugs	2 jours
+Finalisation	Rapport + présentation	1 jour
+8. Livrables attendus
+Code source complet
+Base de données SQL
+Maquettes Figma
+Rapport final
+Présentation PowerPoint
+Lien GitHub
